@@ -13,17 +13,18 @@
 
 ## Quick Info 📋
 
-| Attribute            | Details                                                        |
-| -------------------- | -------------------------------------------------------------- |
-| **Repository**       | `ehd-lib-prompts`                                              |
-| **Type**             | Personal Library / Prompt Archive                              |
-| **Owner**            | Eric L. Hepperle                                               |
-| **Purpose**          | Backup, manage, and reuse prompts from one location            |
-| **Format**           | Markdown (`.md`) prompt files with front matter                |
-| **Primary Use**      | Template-based prompt creation                                 |
-| **Status**           | 🚧 Scaffold – migration in progress                            |
-| **Last Updated**     | TBD                                                            |
-| **Total Prompts**    | TBD                                                            |
+| Attribute         | Details                                             |
+| ----------------- | --------------------------------------------------- |
+| **Repository**    | `ehd-lib-prompts`                                   |
+| **Type**          | Personal Library / Prompt Archive                   |
+| **Owner**         | Eric L. Hepperle                                    |
+| **Purpose**       | Backup, manage, and reuse prompts from one location |
+| **Format**        | Markdown (`.md`) prompt files with front matter     |
+| **Primary Use**   | Template-based prompt creation                      |
+| **Status**        | 🚧 Scaffold – migration in progress                 |
+| **Date Created**  | 2026-12-14                                          |
+| **Last Updated**  | 2026-12-15                                          |
+| **Total Prompts** | TBD                                                 |
 
 ---
 
@@ -62,7 +63,7 @@ Over time, my prompts have ended up scattered across hundreds of folders, repos,
 ### How to Use This Library
 
 - **Location:** Prompts live in [prompts/](/prompts/), grouped by category
-- **Templates:** Start from [_templates/](/_templates/) when writing a new prompt
+- **Templates:** Start from [\_templates/](/_templates/) when writing a new prompt
 - **Index:** Browse the [Prompt Catalog](#prompt-catalog-📖) below to find a close match
 - **Workflow:** Find → Copy → Modify → Save as new file → Commit
 
@@ -132,7 +133,9 @@ cp prompts/[category]/[similar-prompt].md prompts/[category]/[new-prompt].md
 │   └───prompt_patterns
 ├───_tools
 ├───_imports
+├───_uns-prompts // unsorted prompt files
 └───_archive
+
 ```
 
 ---
@@ -142,7 +145,8 @@ cp prompts/[category]/[similar-prompt].md prompts/[category]/[new-prompt].md
 Each prompt file starts with front matter so it can be indexed and searched consistently.
 
 ```markdown
-***
+---
+
 title: "[Prompt Title]"
 category: "[category]"
 tags: [tag1, tag2]
@@ -152,20 +156,25 @@ created: YYYY-MM-DD
 updated: YYYY-MM-DD
 source: "[original location / project]"
 status: draft | active | deprecated
-***
+
+---
 
 ## Purpose
+
 [What this prompt is for]
 
 ## Prompt
+
 [The full prompt text with [PLACEHOLDERS]]
 
 ## Variables
+
 | Placeholder | Description | Example |
 | ----------- | ----------- | ------- |
 | [NAME]      | TBD         | TBD     |
 
 ## Notes
+
 [Tips, known issues, sample outputs]
 ```
 
@@ -209,13 +218,13 @@ status: draft | active | deprecated
 
 Prompts are being consolidated from multiple locations:
 
-| Source Location     | Type          | Status |
-| ------------------- | ------------- | ------ |
-| [Local folders]     | Files         | —      |
-| [Other repos]       | Git           | —      |
-| [External drives]   | Files         | —      |
-| [Cloud drives]      | Files         | —      |
-| [AI chat histories] | Exports       | —      |
+| Source Location     | Type    | Status |
+| ------------------- | ------- | ------ |
+| [Local folders]     | Files   | —      |
+| [Other repos]       | Git     | —      |
+| [External drives]   | Files   | —      |
+| [Cloud drives]      | Files   | —      |
+| [AI chat histories] | Exports | —      |
 
 ---
 
@@ -280,3 +289,12 @@ Mark each prompt's status as:
 - [ ] Build an auto-generated catalog/index script
 - [ ] Decide on public vs. private visibility and license
 - [ ] Remove duplicates and mark deprecated prompts
+
+
+
+---
+
+
+## Notes to be integrated in future updates
+- `_uns-prompts/` is the initial landing place for prompts being migrated from somewhere else
+- `_templates/` is where prompt templates/scaffolds are. These are starter prompt files, sort of fill-in-the blank
